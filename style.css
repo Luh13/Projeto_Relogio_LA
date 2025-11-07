@@ -1,0 +1,36 @@
+/* Centraliza o relógio na tela */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #664897;
+      font-family: "Changa One", sans-serif;
+      font-size: 5em;
+
+      background-image: url(./barbie.jpg);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: rgba(0, 0, 0, 0.657); 
+      background-blend-mode: darken;
+    }
+
+  .changa-one-regular {
+  font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.changa-one-regular-italic {
+  font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+
+div{
+    margin-left: 140px;
+    padding-left: 50px;
+    width: 150px;
+}
